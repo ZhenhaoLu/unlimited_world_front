@@ -1,0 +1,290 @@
+.container {
+    background-color: #f5f5f5;
+    width: 90%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    font-size: 16px;
+    z-index: 11;
+    border: solid;
+    position: relative;
+    box-sizing: border-box;
+    margin: 1% auto;
+    padding: 16px;
+}
+
+.topSection {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.exitButton {
+    width: 80px;
+    height: 36px;
+    flex-shrink: 0;
+    cursor: pointer;
+    /* background-color: #f0f0f0; */
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.indexText {
+    font-size: 16px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.descriptionBoxArea {
+    flex: 1;
+    height: 45px;
+    resize: none;
+    overflow-y: auto;
+    word-wrap: break-word;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: inherit;
+    line-height: 1.3;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+
+.bottomSection {
+    flex: 1;
+    display: flex;
+    gap: 0;
+    overflow: hidden;
+}
+
+.leftPanel, .rightPanel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 0 4px;
+}
+
+.divider {
+    width: 2px;
+    background-color: #000;
+    flex-shrink: 0;
+}
+
+.header {
+    display: flex;
+    font-weight: bold;
+    padding: 8px 0;
+    border-bottom: 2px solid #333;
+    margin-bottom: 4px;
+    flex-shrink: 0;
+    align-items: center;
+}
+
+.nameColumn {
+    flex: 1;
+    min-width: 0;
+    padding: 0 8px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-align: left;
+}
+
+.weightColumn {
+    /* width: 100%; */
+    /* min-width: 10px; */
+    width: 80px;
+    flex-shrink: 0;
+    padding: 0 8px;
+    text-align: right;
+}
+
+.numberColumn {
+    /* width: 80px; */
+    width: 60px;
+    flex-shrink: 0;
+    padding: 0 8px;
+    text-align: right;
+}
+
+.itemList {
+    flex: 1;
+    overflow-y: auto;
+    /* overflow-x: hidden; */
+    margin-bottom: 4px;
+}
+
+.itemRow{
+    display: flex;
+    /* padding: 8px 0; */
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    padding: 5px 15px;
+    margin-bottom: 5px;
+    background-color: #ffffff;
+    /* border-bottom: 1px solid #e0e0e0; */
+    border: 2px solid #999999;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+    /* height: 36px; */
+    /* align-items: center; */
+    /* flex-shrink: 0; */
+}
+
+/* .item:hover {
+    background-color: #f5f5f5;
+} */
+
+.itemRow:hover {
+    background-color: #4a90e2;
+    border-color: #2868a8;
+    font-weight: bold;
+}
+
+.selectedRow {
+    background-color: #4a90e2;
+    border-color: #2868a8;
+    font-weight: bold;
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 8px;
+    border-top: 1px solid #ccc;
+    flex-shrink: 0;
+    height: 50px;
+}
+
+.paginationControls {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.pageButton {
+    width: 40px;
+    height: 32px;
+    cursor: pointer;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.pageInput {
+    width: 30px;
+    /* height: 32px; */
+    padding: 4px 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.totalPages {
+    font-size: 16px;
+}
+
+.jumpButton {
+    width: 60px;
+    height: 32px;
+    cursor: pointer;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.actionButton {
+    width: 60px;
+    height: 32px;
+    flex-shrink: 0;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: 1px solid #0056b3;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.overlay_container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 12;
+}
+
+.confirm_dialog {
+    /* width: 30%; */
+    /* height: 30%; */
+    background-color: #c0c0c0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    z-index: 12;
+}
+
+.confirm_input {
+    flex: 1;
+    padding: 8px 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    z-index: 12;
+}
+
+.confirm_button {
+    padding: 8px 20px;
+    font-size: 16px;
+    background-color: #f44336;
+    color: white;
+    border: 2px solid #d32f2f;
+    border-radius: 8px;
+    cursor: pointer;
+    white-space: nowrap;
+    z-index: 12;
+}
+
+.give_up_button {
+    padding: 8px 20px;
+    font-size: 16px;
+    background-color: blue;
+    color: white;
+    border: 2px solid blue;
+    border-radius: 8px;
+    cursor: pointer;
+    white-space: nowrap;
+    z-index: 12;
+}
+
+.overlayContent {
+    max-width: 70%;
+    background-color: white;
+    color: black;
+    padding: 24px 32px;
+    border-radius: 12px;
+    font-size: 16px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
